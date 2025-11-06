@@ -1,0 +1,5 @@
+{
+  "name": "Admin Dashboard - Quản lý Show Diễn",
+  "description": "Một trang web quản trị để quản lý tài khoản người dùng (nghệ sĩ, nhân viên) và các show diễn. Cho phép thêm, sửa, xóa các bản ghi.",
+  "requestFramePermissions": []
+}
